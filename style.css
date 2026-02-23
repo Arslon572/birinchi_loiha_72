@@ -1,0 +1,87 @@
+.box-1 {
+    text-align: center;
+   outline-width: thin ;
+    height: 10px;
+    background-color: red;
+    border: 1px solid black;
+    border-radius: 50px;
+    padding: 100px;
+}
+.dotted {
+text-align: center;
+ outline-style: dotted;
+ outline-color: rgb(0, 255, 13);
+}
+.dashed {
+ text-align: center;
+ outline-style: dashed;
+ outline-color: rgb(0, 4, 255);
+}
+.solid {
+text-align: center;
+outline-style: solid;
+outline-color: rgb(255, 0, 0);
+}
+.double {
+ text-align: center;
+outline-style: double;
+outline-color: rgb(255, 0, 255);
+}
+.groove {
+ text-align: center;
+outline-style: groove;
+outline-color: rgb(0, 255, 255);
+}
+.ridge {
+  text-align: center;
+outline-style: ridge;
+outline-color: rgb(255, 128, 0);
+}
+.inset {
+ text-align: center;
+outline-style: inset;
+outline-color: rgb(255, 0, 128);
+}
+.outset {
+text-align: center;
+outline-style: outset;
+outline-color: rgb(128, 0, 255);
+}
+.dashed-outline {
+outline: dashed;
+  border-radius: 8px;
+}
+.dotted-outline {
+  outline: dotted red;
+  border-radius: 5px;
+   outline: dotted red;
+  border-radius: 5px;
+}
+.solid-outline {
+ outline: thick ridge pink;
+  border-radius: 8px;
+}
+.ridge-outline {
+ outline: ridge blue;
+  border-radius: 8px;
+}
+h1 {
+    text-align: center;
+    color: rgb(255, 0, 0);
+}
+.outline-offset-1 {
+ margin: 30px;
+  padding: 5px;
+  background: yellow;
+  border: 1px solid black;
+  outline: 3px solid red;
+  outline-offset: -5px;
+}
+.outline-offset-2 {
+  margin: 30px;
+  padding: 5px;
+  background: yellow;
+  border: 1px solid black;
+  outline: 3px solid red;
+  outline-offset: 15px;
+}
